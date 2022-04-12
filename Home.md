@@ -9,6 +9,7 @@ https://www.sciencedirect.com/topics/engineering/hidden-layer-node#:~:text=Feed%
 https://www.c-sharpcorner.com/article/thread-safe-concurrent-collection-in-C-Sharp/
 https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.synchronizedcollection-1?redirectedfrom=MSDN&view=dotnet-plat-ext-6.0
 https://docs.microsoft.com/en-us/dotnet/standard/collections/thread-safe/
+https://medium.com/theburningmonk-com/thread-safe-enumeration-in-c-e300cb438774
 
 Ideas: 
 
